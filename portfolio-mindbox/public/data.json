@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "id": 0,
+      "title": "Proyecto 1 - La salsa",
+      "description": "la salsa no solo es música o baile, sino una expresión de identidad, memoria colectiva y resistencia cultural.",
+      "image": "../src/assets/images/salsa.jpg"
+    },
+    {
+      "id": 1,
+      "title": "Proyecto 2 - Teatro Nacional",
+      "description": "Se refiere a una importante institución cultural, dedicada a la producción de las artes escénicas.",
+      "image": "../src/assets/images/teatro-cartagena.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Proyecto 3 - Med Fashion Week",
+      "description": "Evento que funciona como plataforma para marcas y diseñadores colombianoS, organizado por Inexmoda",
+      "image": "../src/assets/images/fashion.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Proyecto 4",
+      "description": "Es un rascacielos situado en Bogotá, en la zona norte del barrio Las Nieves, es el tercer edificio más alto.",
+      "image": "../src/assets/images/colpatria.jpg"
+    }
+  ]
+}

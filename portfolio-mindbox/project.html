@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Detalle del Proyecto</title>
+  <script type="module" src="https://unpkg.com/vue@3/dist/vue.esm-browser.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css">
+  <style>
+    .project {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 1rem;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 1rem;
+      text-decoration: none;
+      background: #42b983;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="app" class="project">
+    <h1 v-if="project">{{ project.title }}</h1>
+    <img v-if="project" :src="project.image" :alt="project.title" />
+    <p v-if="project">{{ project.description }}</p>
+    <div v-if="project" v-html="project.details"></div>
+
+    <p v-if="!project">Cargando proyecto...</p>
+
+    <a href="index.html" class="button">⬅ Volver</a>
+  </div>
+
+  <script type="module">
+    import { createApp, ref, onMounted } from 'https://unpkg.com/vue@3/dist/vue.esm-browser.js'
+
+    createApp({
+      setup() {
+        const project = ref(null)
+
+        onMounted(async () => {
+          const params = new URLSearchParams(window.location.search)
+          const id = params.get('id')
+
+          try {
+            const res = await fetch('/data.json')
+            const json = await res.json()
+            project.value = json.projects.find(p => p.id == id)
+          } catch (err) {
+            console.error('Error al cargar el proyecto:', err)
+          }
+        })
+
+        return { project }
+      }
+    }).mount('#app')
+  </script>
+</body>
+
+</html>
