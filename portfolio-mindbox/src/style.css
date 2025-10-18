@@ -1,4 +1,5 @@
 @charset "UTF-8";
+
 /*abstracts*/
 /*Variables:para las variables en sass usamos el signo ($)*/
 /*Breackpoints*/
@@ -65,6 +66,7 @@ main {
   gap: 3.125rem;
   padding-top: 3.125rem;
 }
+
 @media (max-width: 480px) {
   main {
     gap: 2rem;
@@ -83,6 +85,7 @@ header {
   z-index: 1000;
   margin-bottom: 50px;
 }
+
 header .logo,
 header .menu,
 header .main-menu {
@@ -90,39 +93,50 @@ header .main-menu {
   align-items: center;
   justify-content: space-between;
 }
+
 header nav ul {
-  display: flex;
   padding: 0;
   margin: 0;
   list-style: none;
+}
+
+header li {
+  display: flex;
   gap: 1.5rem;
 }
+
 header li a {
   text-decoration: none;
   color: #bbfebf;
   font-size: 1.125rem;
 }
+
 header li a:hover {
   color: #fff;
 }
+
 header li a.active {
   color: #d094f9;
   border-bottom: 1px solid #d094f9;
   font-weight: 700;
 }
+
 header .settings {
   display: flex;
   align-items: flex-end;
   gap: 1rem;
 }
+
 header .settings a {
   display: inline-block;
   color: #d094f9;
   text-decoration: none;
 }
+
 header .settings a:hover {
   color: #fff;
 }
+
 header .settings img {
   width: 2.5rem;
   height: 2.5rem;
@@ -131,6 +145,7 @@ header .settings img {
   display: initial;
   cursor: pointer;
 }
+
 header .settings img:hover {
   opacity: 0.8;
 }
@@ -140,30 +155,38 @@ header .settings img:hover {
     padding: 1rem;
     /*scroll horizontal*/
   }
+
   header .menu {
     flex-direction: column;
     gap: 1rem;
     align-items: initial;
   }
+
   header .logo {
     justify-content: center;
   }
+
   header .logo img {
     width: 60%;
   }
+
   header .main-menu {
     overflow: auto;
   }
+
   header nav ul {
     gap: 0.8rem;
   }
+
   header nav ul li a {
     font-size: 1rem;
   }
+
   header .settings {
     justify-content: center;
   }
 }
+
 /* Definir propiedades del footer */
 footer {
   background-color: #581c7d;
@@ -171,6 +194,7 @@ footer {
   text-align: center;
   margin-top: 50px;
 }
+
 footer span {
   color: #fff;
   font-size: 1.125rem;
@@ -204,9 +228,11 @@ section h2 {
   align-items: flex-start;
   gap: 1rem;
 }
+
 .box h3 {
   color: #041d17;
 }
+
 .box button,
 .box .button {
   display: inline-block;
@@ -219,30 +245,40 @@ section h2 {
   /*Transición*/
   /*Animación con keyframes*/
 }
+
 .box button .button:hover,
 .box .button .button:hover {
   transition: all 0.3s ease;
 }
+
 .box button .wobble,
 .box .button .wobble {
   animation: wobble 0.8s;
 }
+
 @keyframes wobble {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateX(0%);
   }
+
   15% {
     transform: translateX(-25%) rotate(-5deg);
   }
+
   30% {
     transform: translateX(20%) rotate(3deg);
   }
+
   45% {
     transform: translateX(-15%) rotate(-3deg);
   }
+
   60% {
     transform: translateX(10%) rotate(2deg);
   }
+
   75% {
     transform: translateX(-5%) rotate(-1deg);
   }
@@ -263,10 +299,12 @@ section h2 {
     display: grid;
     grid-template-columns: 1fr;
   }
+
   .dashboard div .box {
     width: 100%;
   }
 }
+
 .inspiration div {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -277,9 +315,11 @@ section h2 {
 .card img {
   border-radius: 1.25rem 1.25rem 0 0;
 }
+
 .card img :hover {
   opacity: 0.8;
 }
+
 .card .info {
   display: flex;
   padding: 1.25rem;
@@ -288,25 +328,31 @@ section h2 {
   flex-wrap: nowrap;
   justify-content: space-between;
 }
+
 .card .info .txt {
   display: flex;
+  gap: 1rem;
   flex-wrap: nowrap;
   flex-direction: column;
   color: #fff;
 }
+
 .card .info .txt h3 {
   color: #bbfebf;
   font-size: 1.563rem;
   font-weight: 700;
 }
+
 .card .info .txt .date {
   font-size: 0.875rem;
   color: #fff;
 }
+
 .card .info .txt p {
   font-size: 1.125rem;
   font-weight: 400;
 }
+
 .card .info .button {
   width: 90px;
   display: flex;
@@ -319,15 +365,18 @@ section h2 {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
+
   .inspiration div .card h3 {
     font-size: 1rem;
   }
 }
+
 .swiper-car {
   width: 60%;
   align-items: center;
   padding: 10px 40px;
 }
+
 .swiper-car .swiper-slide {
   position: relative;
   text-align: center;
@@ -337,28 +386,34 @@ section h2 {
   text-align: start;
   box-shadow: 0px 4px 4px rgba(196, 196, 196, 0.25);
 }
+
 .swiper-car .swiper-slide img {
   display: block;
   width: 100%;
   height: 180px;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border-top-left-radius: 15px;
   border-top-right-radius: 15px;
 }
+
 .swiper-car .swiper-slide .card-description {
   padding: 1rem 1rem;
 }
+
 .swiper-car .swiper-slide .card-link {
   text-align: center;
 }
+
 .swiper-car .swiper-slide .card-link a {
   text-decoration: none;
   color: #1d6ce2;
 }
+
 .swiper-car .swiper-button-next {
   right: 26px !important;
 }
+
 .swiper-car .swiper-button-prev {
   left: 26px !important;
 }
@@ -373,6 +428,7 @@ section h2 {
   flex-direction: column;
   gap: 2rem;
 }
+
 .inspiration-add button {
   background-color: #581c7d;
   border: none;
@@ -389,23 +445,28 @@ section h2 {
   flex-direction: column;
   gap: 1rem;
 }
+
 .inspiration-form .resaltado {
   background: #f0f8ff;
 }
+
 .inspiration-form .agrandado {
   font-size: 1.5rem;
   color: #0066cc;
 }
+
 .inspiration-form #mensaje {
   margin-top: 1rem;
   font-weight: bold;
 }
+
 .inspiration-form label {
   font-size: 1.125rem;
   color: #1e1e1e;
 }
 
 input[type=text],
+[type=email],
 textarea {
   border: 1px solid #1e1e1e;
   border-radius: 0.313rem;
@@ -413,6 +474,7 @@ textarea {
   font-size: 1rem;
   width: 100%;
 }
+
 input[type=text] textarea,
 textarea textarea {
   height: 12.5rem;
@@ -431,6 +493,7 @@ textarea:focus-visible {
   grid-template-columns: 1fr 1fr;
   gap: 3.125rem;
 }
+
 .notes .card-w {
   background: #f6f6f6;
   padding: 1.25rem;
@@ -444,6 +507,7 @@ textarea:focus-visible {
   más sencilla la distribución de los elementos, quize utilizarla para practicar lo visto en clases */
   grid-template-areas: "first first" "second second" "third fourth" "fifth fifth";
 }
+
 .notes .card-w h1 {
   font-size: 3rem;
   font-weight: 700;
@@ -453,11 +517,14 @@ textarea:focus-visible {
   letter-spacing: 4px;
   padding-top: 15px;
 }
-.notes .card-w::after, .notes .card-w::before {
+
+.notes .card-w::after,
+.notes .card-w::before {
   content: "";
   border-left: 3px solid #581c7d;
   transform: skew(25deg);
 }
+
 .notes .card-w a.button {
   display: inline-block;
   padding: 0.625rem 1.25rem;
@@ -469,28 +536,38 @@ textarea:focus-visible {
   /*Transición*/
   /*Animación con keyframes*/
 }
+
 .notes .card-w a.button .button:hover {
   transition: all 0.3s ease;
 }
+
 .notes .card-w a.button .wobble {
   animation: wobble 0.8s;
 }
+
 @keyframes wobble {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateX(0%);
   }
+
   15% {
     transform: translateX(-25%) rotate(-5deg);
   }
+
   30% {
     transform: translateX(20%) rotate(3deg);
   }
+
   45% {
     transform: translateX(-15%) rotate(-3deg);
   }
+
   60% {
     transform: translateX(10%) rotate(2deg);
   }
+
   75% {
     transform: translateX(-5%) rotate(-1deg);
   }
@@ -499,15 +576,19 @@ textarea:focus-visible {
 .notes h1 {
   grid-area: first;
 }
+
 .notes .text-box {
   grid-area: second;
 }
+
 .notes .box-w {
   grid-area: third;
 }
+
 .notes .box-wh {
   grid-area: fourth;
 }
+
 .notes .button {
   grid-area: fifth;
 }
@@ -518,12 +599,14 @@ textarea:focus-visible {
   padding: 1.25rem;
   border-radius: 0.5rem;
 }
+
 .notes .box-w .number,
 .notes .box-w p,
 .box-wh .number,
 .box-wh p {
   color: #bbfebf;
 }
+
 .notes .box-w .number,
 .box-wh .number {
   font-size: 2.813rem;
@@ -546,6 +629,12 @@ textarea:focus-visible {
   color: #fff;
 }
 
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
 /* Sección Información cajas*/
 .info-boxes {
   display: flex;
@@ -554,6 +643,7 @@ textarea:focus-visible {
   /* Uso de de pseudo clase nth-child, para poder aplicar estilos solamente al segundo hijo del
   contenido de 3 cajas */
 }
+
 .info-boxes .box-notes {
   flex-grow: 1;
   background: #fbf4ff;
@@ -564,16 +654,20 @@ textarea:focus-visible {
   gap: 1.25rem;
   /* Uso de de pseudo elementos, para poner un simbolo y despúes de un elemento*/
 }
+
 .info-boxes .box-notes h2 {
   font-weight: 700;
 }
+
 .info-boxes .box-notes h2::after {
   content: " ➥";
 }
+
 .info-boxes .box-notes:nth-child(2) {
   background: #e5efe5;
   justify-content: flex-end;
 }
+
 .info-boxes .button {
   display: inline-block;
   padding: 0.625rem 1.25rem;
@@ -585,28 +679,38 @@ textarea:focus-visible {
   /*Transición*/
   /*Animación con keyframes*/
 }
+
 .info-boxes .button .button:hover {
   transition: all 0.3s ease;
 }
+
 .info-boxes .button .wobble {
   animation: wobble 0.8s;
 }
+
 @keyframes wobble {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateX(0%);
   }
+
   15% {
     transform: translateX(-25%) rotate(-5deg);
   }
+
   30% {
     transform: translateX(20%) rotate(3deg);
   }
+
   45% {
     transform: translateX(-15%) rotate(-3deg);
   }
+
   60% {
     transform: translateX(10%) rotate(2deg);
   }
+
   75% {
     transform: translateX(-5%) rotate(-1deg);
   }
@@ -617,11 +721,15 @@ textarea:focus-visible {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
+
   .info-boxes {
     gap: 2rem;
     flex-direction: column;
   }
+
   .class-info {
     display: none;
   }
-}/*# sourceMappingURL=main.css.map */
+}
+
+/*# sourceMappingURL=main.css.map */

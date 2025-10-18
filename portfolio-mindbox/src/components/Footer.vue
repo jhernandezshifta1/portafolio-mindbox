@@ -1,6 +1,6 @@
 <template>
   <!--ETIQUETA FOOTER-->
   <footer>
-    <span><strong>© 2025 Mindbox. </strong>Todos los derechos reservados</span>
+    <span><b>© 2025 Mindbox. </b>Todos los derechos reservados</span>
   </footer>
 </template>

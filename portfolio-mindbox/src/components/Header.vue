@@ -7,8 +7,10 @@
 
       <nav class="main-menu">
         <ul>
-          <li v-for="entry in navEntries" :key="entry.name">
-            <a :href="entry.link">{{ entry.name }}</a>
+          <li>
+            <router-link to="/">Home</router-link>
+            <router-link to="/about">About</router-link>
+            <router-link to="/Contact">Contact</router-link>
           </li>
         </ul>
       </nav>

@@ -15,14 +15,30 @@
     {
       "id": 2,
       "title": "Proyecto 3 - Med Fashion Week",
-      "description": "Evento que funciona como plataforma para marcas y diseñadores colombianoS, organizado por Inexmoda",
+      "description": "Evento que funciona como plataforma para marcas y diseñadores colombianos, organizado por Inexmoda",
       "image": "../src/assets/images/fashion.jpg"
     },
     {
       "id": 3,
-      "title": "Proyecto 4",
+      "title": "Proyecto 4 - Torre Colpatria",
       "description": "Es un rascacielos situado en Bogotá, en la zona norte del barrio Las Nieves, es el tercer edificio más alto.",
       "image": "../src/assets/images/colpatria.jpg"
+    }
+  ],
+   "messages": [
+    {
+      "id": 1,
+      "name": "Jessica Hernández",
+      "email": "jessica@example.com",
+      "comment": "Me encantó el proyecto de la salsa, refleja nuestra identidad cultural.",
+      "date": "2025-10-11 10:23 AM"
+    },
+    {
+      "id": 2,
+      "name": "Carlos Pérez",
+      "email": "carlos@example.com",
+      "comment": "El proyecto del Teatro Nacional está muy bien documentado.",
+      "date": "2025-10-11 11:45 AM"
     }
   ]
 }
